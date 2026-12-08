@@ -1,51 +1,38 @@
 # Portfolio — TOTO Yao Wonder Japhet
 
-Étudiant en licence professionnelle **Réseaux & Cybersécurité** (ESIG Global Success, Lomé).
-Réseau et pare-feu, SOC et détection, tests d'intrusion en laboratoire.
+Site statique multi-pages. HTML / CSS / JS strictement séparés.
 
-🌐 **Site en ligne : [mitnick32.github.io/Portfolio](https://mitnick32.github.io/Portfolio/)**
-
-## Pages
-
-| Page | Contenu |
-|---|---|
-| [Accueil](https://mitnick32.github.io/Portfolio/) | Présentation et domaines : construire, surveiller, éprouver |
-| [À propos](https://mitnick32.github.io/Portfolio/apropos.html) | Parcours, formation, homelab Proxmox |
-| [Compétences](https://mitnick32.github.io/Portfolio/competences.html) | Outils par domaine, niveaux, certifications |
-| [Projets](https://mitnick32.github.io/Portfolio/projets.html) | 13 projets filtrables : réseau, SOC, offensif, forensique, systèmes |
-| [Expérience](https://mitnick32.github.io/Portfolio/experience.html) | Chronologie et CV |
-| [Contact](https://mitnick32.github.io/Portfolio/contact.html) | LinkedIn, GitHub, Credly, formulaire |
-
-## Projets mis en avant
-
-- **BANKSEC** : sécurisation d'une infrastructure bancaire (pfSense + Snort IPS, WAF ModSecurity / OWASP CRS, CSP, analyse de risques), challenge Code & Shield 2026.
-- **Stack SOC sur homelab Proxmox** : Wazuh, Suricata, Graylog, TheHive / Cortex, honeypot T-Pot.
-- **VPN IPSec site-à-site** : Cisco 7200 et ASA.
-- **Purple Team Lab** : attaque depuis Kali, détection avec Wazuh, ajustement des règles.
-
-## Structure du dépôt
-
+## Structure
 ```
-.
-├── index.html          Accueil
-├── apropos.html        À propos
-├── competences.html    Compétences et certifications
-├── projets.html        Projets
-├── experience.html     Expérience et CV
-├── contact.html        Contact
-├── 404.html            Page d'erreur
-└── assets/
-    ├── css/style.css   Styles
-    ├── js/main.js      Interactions (menu, filtres, animations)
-    ├── img/photo.webp  Portrait
-    └── cv.pdf          CV
+index.html          Accueil (hero + portrait flottant)
+apropos.html        Parcours, formation, homelab
+competences.html    Boîte à outils + jauges + certifications
+projets.html        13 projets, filtrables par domaine
+experience.html     Chronologie + CV
+contact.html        Réseaux + formulaire (envoi direct)
+assets/css/style.css
+assets/js/main.js
+assets/img/photo.webp
+assets/cv.pdf       <-- placeholder, à remplacer
 ```
 
-Site statique, sans framework : HTML, CSS et JavaScript séparés. Il est hébergé sur GitHub Pages, branche `main`, à la racine.
+## Avant publication
+1. `assets/cv.pdf` — remplacer par le vrai CV.
+2. **Activer le formulaire** : au tout premier message envoyé, FormSubmit adresse un e-mail
+   de confirmation à `totowonder010@gmail.com`. Cliquer le lien dedans une seule fois.
+   Ensuite, chaque message du site arrive directement dans la boîte, sans ouvrir de client mail.
+3. Chiffres du hero (`data-count`) et niveaux des jauges (`data-level`) : à ajuster.
 
-## Lancer en local
-
+## Mise en ligne (GitHub Pages)
 ```bash
-python -m http.server 8000
-# puis http://localhost:8000
+git init && git add . && git commit -m "portfolio"
+git branch -M main
+git remote add origin git@github.com:USER/USER.github.io.git
+git push -u origin main
+```
+Puis Settings → Pages → Branch : `main` / `root`.
+
+## Test local
+```bash
+python3 -m http.server 8000
 ```
