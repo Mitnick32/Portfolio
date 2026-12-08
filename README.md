@@ -7,7 +7,7 @@ Site statique multi-pages. HTML / CSS / JS strictement séparés.
 index.html          Accueil (hero + portrait flottant)
 apropos.html        Parcours, formation, homelab
 competences.html    Boîte à outils + jauges + certifications
-projets.html        13 projets, filtrables par domaine
+projets.html        14 projets, filtrables par domaine
 experience.html     Chronologie + CV
 contact.html        Réseaux + formulaire (envoi direct)
 assets/css/style.css

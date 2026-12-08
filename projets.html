@@ -52,7 +52,7 @@
     <div class="wrap">
       <div class="section-head reveal" style="max-width:74ch">
         <p class="eyebrow">Projets</p>
-        <h1 style="margin:1rem 0 1.1rem; font-size:clamp(2.1rem,4.4vw,3.3rem)">Treize projets. Tous ont vraiment tourné.</h1>
+        <h1 style="margin:1rem 0 1.1rem; font-size:clamp(2.1rem,4.4vw,3.3rem)">Quatorze projets. Tous ont vraiment tourné.</h1>
         <p class="lead">Certains viennent des cours, d'autres de mon homelab. Filtre par domaine si tu cherches quelque chose de précis.</p>
       </div>
     </div>
@@ -68,7 +68,7 @@
         <button class="filter" data-filter="forensics" data-cursor="Filtrer">Forensique</button>
         <button class="filter" data-filter="systemes" data-cursor="Filtrer">Systèmes</button>
       </div>
-      <p class="mono reveal" style="font-size:.76rem; color:var(--muted); letter-spacing:.1em; margin-bottom:26px"><span id="project-count">13</span> PROJETS AFFICHÉS · CLIQUE SUR « EN SAVOIR PLUS » POUR LE DÉTAIL</p>
+      <p class="mono reveal" style="font-size:.76rem; color:var(--muted); letter-spacing:.1em; margin-bottom:26px"><span id="project-count">14</span> PROJETS AFFICHÉS · CLIQUE SUR « EN SAVOIR PLUS » POUR LE DÉTAIL</p>
 
       <div class="grid grid--2">
 
@@ -82,6 +82,18 @@
           </button>
           <div class="acc__panel" id="prj-13">
             <ul><li>pfSense en périmètre : NAT vers la DMZ, refus par défaut, administration par tunnel SSH</li><li>Snort en mode IPS (ET Open) : scan nmap et injection repérés, IP de l'attaquant bannie automatiquement</li><li>WAF ModSecurity + OWASP CRS : injection SQL, XSS et attaques d'API bloquées (avant : 4 comptes clients volés, après : 403)</li><li>CSP contre le skimming de carte, règle anti-DoS maison (20 requêtes en 2 s, puis 429)</li><li>Analyse de risques ISO 27005 / EBIOS RM, architecture cible en VLAN, PCI DSS, dossier technique de 24 pages</li></ul>
+          </div>
+        </article>
+        <article class="project reveal" data-cat="soc" id="soar">
+          <span class="project__tag" data-t="soc">SOC · Automatisation</span>
+          <h3>SOAR — automatiser la réponse aux incidents</h3>
+          <p>Contribution au projet de Rachad Aledji. Une alerte Suricata ou Splunk arrive, et trente secondes plus tard le cas est ouvert, analysé, l'IP bloquée et l'équipe prévenue.</p>
+          <button class="acc__btn acc__btn--inline" aria-expanded="false" aria-controls="prj-14" data-cursor="Détails">
+            <span class="acc__label">En savoir plus</span>
+            <span class="acc__plus" aria-hidden="true"></span>
+          </button>
+          <div class="acc__panel" id="prj-14">
+            <ul><li>Chaîne complète : Suricata / Splunk → TheHive → Cortex → MISP → VirusTotal → Telegram</li><li>Deux services Python : réception des alertes par webhook, puis traitement automatique des cas</li><li>Réponse active : blocage pare-feu de l'IP attaquante, quarantaine des fichiers malveillants</li><li>Ma part : guide d'installation de A à Z, script d'installation du capteur Suricata, règles de détection</li><li>Correction du lancement des analyseurs Cortex (mauvaise image, jobs en échec sans message)</li></ul>
           </div>
         </article>
         <article class="project reveal" data-cat="soc" id="soc">
