@@ -13,11 +13,11 @@ contact.html        Réseaux + formulaire (envoi direct)
 assets/css/style.css
 assets/js/main.js
 assets/img/photo.webp
-assets/cv.pdf       <-- placeholder, à remplacer
+assets/cv.pdf       CV (1 page)
 ```
 
 ## Avant publication
-1. `assets/cv.pdf` — remplacer par le vrai CV.
+1. ~~`assets/cv.pdf` — remplacer par le vrai CV.~~ Fait.
 2. **Activer le formulaire** : au tout premier message envoyé, FormSubmit adresse un e-mail
    de confirmation à `totowonder010@gmail.com`. Cliquer le lien dedans une seule fois.
    Ensuite, chaque message du site arrive directement dans la boîte, sans ouvrir de client mail.
